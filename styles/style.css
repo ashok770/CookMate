@@ -1,0 +1,339 @@
+/* --- NAVBAR --- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0d4b2d;
+  padding: 15px 40px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 22px;
+  font-weight: bold;
+  color: white;
+}
+
+.logo img {
+  width: 45px;
+  height: 45px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+/* Navbar menu styling */
+.navbar ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 16px;
+}
+.navbar a:hover {
+  opacity: 0.7;
+}
+
+/* --- HERO SECTION --- */
+.hero {
+  background-image: url("../assets/images/banner.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 380px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+.hero-content h1 {
+  font-size: 42px;
+  font-weight: 700;
+}
+
+.hero-content p {
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.btn {
+  background: #ff9800;
+  padding: 12px 24px;
+  font-weight: bold;
+  border-radius: 8px;
+  color: black;
+  text-decoration: none;
+}
+
+/* --- FEATURED SECTION --- */
+.featured {
+  padding: 40px;
+  text-align: center;
+}
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 20px;
+}
+
+.card {
+  width: 260px;
+  background: white;
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px 0;
+  background: #0d4b2d;
+  color: white;
+  margin-top: 40px;
+}
+
+.page-header {
+  text-align: center;
+  padding: 30px 0;
+  background: #f9faf7;
+}
+
+.page-header h2 {
+  font-size: 32px;
+}
+
+.filters {
+  text-align: center;
+  padding: 20px 0;
+}
+
+#searchInput {
+  padding: 10px 15px;
+  width: 250px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+}
+
+.category-buttons button {
+  margin: 5px;
+  padding: 8px 15px;
+  border-radius: 6px;
+  border: 1px solid green;
+  background: white;
+  cursor: pointer;
+}
+
+.recipe-grid {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 30px;
+}
+
+.recipe-grid .card {
+  width: 240px;
+  padding: 10px;
+  background: white;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.recipe-grid img {
+  width: 100%;
+  border-radius: 12px;
+}
+/* Reset basic spacing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #0a4626;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 30px;
+}
+
+.navbar .logo {
+  display: flex;
+  align-items: center;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.navbar .logo img {
+  width: 30px;
+  margin-right: 10px;
+}
+
+.navbar nav ul {
+  display: flex;
+  list-style: none;
+}
+
+.navbar nav ul li a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 15px;
+  font-size: 15px;
+}
+
+/* Recipe Hero Image */
+.recipe-hero img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-bottom: 3px solid #0a4626;
+}
+
+/* Main content */
+.recipe-container {
+  max-width: 900px;
+  margin: 40px auto;
+  text-align: center;
+}
+
+.recipe-container h1 {
+  margin-bottom: 15px;
+}
+
+.recipe-meta {
+  margin-bottom: 20px;
+  color: gray;
+}
+
+/* Align text left inside lists */
+.recipe-container ul,
+.recipe-container ol {
+  text-align: left;
+  margin-top: 10px;
+  padding-left: 25px;
+}
+
+/* Footer */
+footer {
+  background-color: #0a4626;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+/* Layout Defaults */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fafafa;
+  color: #333;
+}
+
+.container {
+  width: 80%;
+  margin: auto;
+  padding: 20px 0;
+}
+
+/* Navbar */
+.navbar {
+  background: #0c4b2e;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 40px;
+}
+
+.navbar img {
+  width: 35px;
+}
+
+.navbar nav a {
+  color: white;
+  margin: 0 12px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* Hero Banner */
+.recipe-banner img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Recipe Header */
+.recipe-header h1 {
+  text-align: center;
+  margin: 10px 0;
+}
+
+.meta,
+.rating {
+  text-align: center;
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+.actions {
+  text-align: center;
+  margin: 10px 0;
+}
+
+.actions button {
+  background: #ffa500;
+  border: none;
+  padding: 8px 14px;
+  margin: 5px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Columns */
+.columns {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 50px;
+  margin-top: 20px;
+}
+
+.columns .col {
+  width: 50%;
+}
+
+/* Reviews */
+.reviews {
+  margin-top: 40px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #0c4b2e;
+  color: white;
+  margin-top: 50px;
+}

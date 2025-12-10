@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>All Recipes | CookMate</title>
+    <link rel="stylesheet" href="styles/style.css" />
+  </head>
+
+  <body>
+    <!-- NAVBAR (reuse) -->
+    <header class="navbar">
+      <div class="logo">
+        <img src="assets/images/logo.png" alt="CookMate Logo" />
+        <span>CookMate</span>
+      </div>
+
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="recipes.html">Recipes</a></li>
+          <li><a href="#">Categories</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Login</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- PAGE TITLE -->
+    <section class="page-header">
+      <h2>All Recipes</h2>
+    </section>
+
+    <!-- SEARCH + FILTERS -->
+    <section class="filters">
+      <input type="text" id="searchInput" placeholder="Search recipes..." />
+
+      <div class="category-buttons">
+        <button>All</button>
+        <button>Breakfast</button>
+        <button>Lunch</button>
+        <button>Dinner</button>
+        <button>Dessert</button>
+      </div>
+    </section>
+
+    <!-- RECIPES LIST -->
+    <section class="recipe-grid">
+      <div class="card">
+        <img src="assets/images/chicken.jpg" alt="Chicken" />
+        <h3>Roasted Chicken</h3>
+        <button>View Recipe</button>
+      </div>
+
+      <div class="card">
+        <img src="assets/images/bowl.png" alt="Vegan Bowl" />
+        <h3>Vegan Bowl</h3>
+        <button>View Recipe</button>
+      </div>
+
+      <div class="card">
+        <img src="assets/images/cake.jpg" alt="Cake" />
+        <h3>Chocolate Cake</h3>
+        <button>View Recipe</button>
+      </div>
+
+      <!-- We will add more dynamically later -->
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>© 2025 CookMate - All Rights Reserved</p>
+    </footer>
+
+    <script src="scripts/app.js"></script>
+  </body>
+</html>
